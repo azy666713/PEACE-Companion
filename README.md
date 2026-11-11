@@ -11,7 +11,7 @@
 
 ## How It All Started
 
-With AI data centres consuming increasingly ridiculous amounts of hardware, I looked at my own PC and realised something horrifying.
+With AI data centres consuming increasingly ridiculous amounts of hardware, I looked at my own PC and realised something.
 
 My DRAM was only being used 5% of the time.
 
