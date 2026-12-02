@@ -10,12 +10,9 @@
 
 ## How It All Started
 
-With AI data centres consuming increasingly ridiculous amounts of hardware, I looked at my own PC and realised something horrifying.
-
+With AI data centres consuming increasingly ridiculous amounts of hardware, I looked at my own PC and realised
 My DRAM was only being used 5% of the time.
-
 Clearly, this was unacceptable.
-
 So instead of letting perfectly good memory go to waste, I decided to build an autonomous AI companion capable of running continuously, 24 hours a day, 7 days a week.
 
 **Problem solved. My DRAM now has a full-time job. Unfortunately, so do I.**
