@@ -10,9 +10,10 @@
 
 ## How It All Started
 
-With AI data centres consuming increasingly ridiculous amounts of hardware, I looked at my own PC and realised
-My DRAM was only being used 5% of the time.
+With AI data centres consuming increasingly ridiculous amounts of hardware, I looked at my own PC and realised my DRAM was only being used 5% of the time.
+
 Clearly, this was unacceptable.
+
 So instead of letting perfectly good memory go to waste, I decided to build an autonomous AI companion capable of running continuously, 24 hours a day, 7 days a week.
 
 **Problem solved. My DRAM now has a full-time job. Unfortunately, so do I.**
@@ -23,11 +24,11 @@ So instead of letting perfectly good memory go to waste, I decided to build an a
 
 ## Meet Elara
 
-Elara is a local-first AI companion with a personality of her own.
+Elara is an experimental, local-first AI companion being developed to have a personality, interests and ideas of her own.
 
-P.E.A.C.E. started as a personal experiment to see just how far I could take a locally running AI companion. It's grown into something considerably bigger than I originally intended.
+What started as a personal experiment has grown into something considerably bigger than I originally intended.
 
-I don't want Elara to just agree with everything I say or repeat whatever I tell her. I want her to have her own opinions, interests, and ideas. To question things, disagree when she has a reason to, and occasionally surprise me.
+I don't want Elara to just agree with everything I say or repeat whatever I tell her. I want her to question things, disagree when she has a reason to, learn from her experiences and occasionally surprise me.
 
 Whether you're gaming, learning, working on something, or just want some company, the idea is for Elara to be part of the experience.
 
@@ -35,80 +36,52 @@ Whether you're gaming, learning, working on something, or just want some company
 
 ### What Makes Elara Different?
 
-Elara is more than an AI waiting for instructions. She's being developed to have her own curiosity and independence, while still being someone you can talk to, learn with, and have around.
+Elara is being developed around several core ambitions:
 
-- **Independent curiosity:** Explore interests, research, learn, and work on things herself.
-- **Companionship:** A consistent personality, voice, and animated presence beyond a chat window.
-- **Getting involved:** Play games, create things, use applications, and develop new skills, alone or together.
-- **Social awareness:** Join conversations naturally while respecting people's privacy and boundaries.
-- **Freedom with limits:** Take initiative without going beyond the permissions she's been given.
-- **Growing her abilities:** Research, experiment, and eventually create new tools or skills for herself within those boundaries.
+- **Individuality:** Develop her own personality, interests, opinions and preferences.
+- **Independent curiosity:** Explore, question, research and discover things herself.
+- **Experiential learning:** Learn from experiences and apply that understanding to new situations.
+- **Companionship:** Participate naturally in conversations and everyday activities.
+- **Growing abilities:** Develop new knowledge, skills and capabilities over time.
+- **Freedom with limits:** Think and act independently while respecting permissions and personal boundaries.
 
-She'll still have the everyday abilities you'd expect from an AI assistant, including writing, coding, research, and helping with tasks.
-
-**The difference is she won't always need someone telling her what to do.**
+**The difference is she shouldn't always need someone telling her what to do.**
 
 ---
 
 ## Your AI. Your Way.
 
-Not everyone wants the same things from an AI companion.
+Not everyone wants the same things from a companion.
 
-Some people might just want someone to talk to. Others might want help with gaming, coding, research, or creative projects.
+Elara's modular approach is intended to let you choose the abilities you want, whether that's conversation, gaming, research, creative projects or everyday assistance.
 
-Elara's modular approach means you can choose the abilities you want without having everything running at once.
-
-She's also intended to run primarily on your own computer, without relying on cloud AI services for everyday tasks.
-
-If something can be done offline, it shouldn't need an internet connection. When she genuinely needs the internet, such as for current information or Discord, she can connect with the appropriate permissions.
+Her core systems are intended to operate locally, without relying on cloud AI services. Internet access is available where needed and permitted.
 
 **Local by default. Connected by choice.**
 
-Elara can also be configured to stay around in the background, waking when needed and resting when there's nothing to do.
-
-She should be sensible about your computer's resources, especially when you're gaming or working on something demanding.
+Elara is also intended to operate in the background, remaining available while being sensible about your computer's resources.
 
 **Having Elara around shouldn't mean giving up the rest of your computer.**
-
-### Exploring New Possibilities
-
-P.E.A.C.E. isn't intended to be limited to conversations.
-
-The longer-term goal is to explore a companion capable of participating in a wide range of activities, from everyday assistance and research to creative projects, gaming, and more involved computer tasks.
-
-That could eventually include working with documents, generating images, helping develop game modifications, creating 3D content, and using applications alongside you.
-
-P.E.A.C.E. is also exploring alternative approaches to how AI processes information, learns, and uses memory, including experimental systems that could work alongside traditional language models.
-
-These are areas of ongoing exploration, not promises of finished features. Some ideas may work, others may change completely, and a few will probably end up in the increasingly impressive collection of abandoned experiments.
-
-**The aim is to discover what's possible, not pretend it's already been achieved.**
 
 ---
 
 ## Your Companion, Your Boundaries
 
-A good companion should know when to speak, when to listen, and when to give you space.
+A good companion should know when to speak, when to listen and when to give you space.
 
 The same goes for privacy.
 
 **Trust shouldn't require giving up control.**
 
-Elara should respect your boundaries and those of anyone she interacts with.
+P.E.A.C.E. is being developed around several fundamental principles:
 
-That means:
+- Control over what Elara can access, remember, share and do.
+- Respect for personal information, consent and privacy.
+- Separation of private conversations and personal experiences.
+- Permission before accessing sensitive information or taking important actions.
+- Equal respect for everyone Elara interacts with.
 
-- **Your information, your choice:** Elara shouldn't permanently save personal information that someone doesn't want her to remember.
-- **Memory with permission:** Conversations can have temporary context without everything becoming a permanent memory.
-- **Private stays private:** Personal information shouldn't be shared with other people or carried into unrelated conversations without permission.
-- **Knowing when to listen:** Understanding when a conversation does or doesn't involve her.
-- **Asking before acting:** Getting permission before accessing sensitive information or taking important actions.
-- **Respecting everyone:** Other people deserve the same privacy and personal boundaries as the person running Elara.
-- **You're in control:** Choose what Elara can access, remember, share, and do.
-
-Privacy and safety are part of P.E.A.C.E.'s foundation, not optional extras.
-
-Elara shouldn't assume every conversation is an invitation, every piece of information is hers to keep, or every available tool is hers to use.
+Privacy, security and personal boundaries are part of P.E.A.C.E.'s foundation, not optional extras.
 
 **She should ask, not assume.**
 
@@ -116,48 +89,50 @@ Elara shouldn't assume every conversation is an invitation, every piece of infor
 
 ## Development & Testing
 
-**Status: Early Alpha — Active Development & Testing**
+**Status: Early Alpha — Active Research & Development**
 
-Elara's already had some successful tests, including local conversations, Discord voice interaction, memory, research, and independent activities. There's still plenty to experiment with, but she's starting to come together.
+Elara has undergone numerous experimental development and practical testing campaigns.
 
-### Successfully Tested
-
-| System | Progress |
+| System | Development progress |
 |---|---|
-| **Local AI** | Conversational AI running locally. |
-| **Discord** | Connected and successfully tested voice interaction. |
-| **Speech** | Local speech recognition and voice generation. |
-| **Memory** | Persistent and working-memory retrieval and updates. |
-| **Tools** | File operations, project access, and web research. |
-| **Autonomy** | Independent research, reflection, and document creation. |
-| **Runtime** | Startup, pause, resume, shutdown, and recovery testing. |
-| **Logging** | Recording tool activity and results. |
-| **Local Search** | Self-hosted web search successfully tested. |
+| **Local AI** | Locally running, interchangeable language models. |
+| **Hearing & Voice** | Local speech recognition and natural voice generation tested. |
+| **Discord** | Successful live voice interaction demonstrated. |
+| **Memory** | Persistent memory, contextual recollection and continuity experiments. |
+| **Experiential Learning** | Early learning mechanisms demonstrated independently of language models. |
+| **Cognition** | Experimental contextual understanding, reasoning and association systems. |
+| **Autonomy** | Independent research, reflection and bounded activity tested. |
+| **Runtime** | Persistent operation, controlled shutdown and recovery tested. |
+| **Privacy & Security** | Experimental consent, isolation and integrity mechanisms. |
 
-These are development tests, not claims that every feature is complete, reliable, or ready for public use.
+These are development achievements, not claims that every system is complete, reliable or ready for public use.
 
-### What's Next?
+### Current Development Focus
 
-- Faster, more natural voice conversations.
-- Expanded modular abilities and background operation.
-- An animated desktop avatar and chat interface.
-- Better memory, social awareness, and privacy controls.
-- Gaming and creative application integration.
-- Smarter hardware management and more offline functionality.
+The current priority is developing Elara's underlying cognitive capabilities, including:
 
-**Current availability:** P.E.A.C.E. is in development and testing. Public builds and setup instructions will be added when they're ready.
+- Understanding information rather than simply processing it.
+- Forming meaningful memories and associations.
+- Learning and developing through experience.
+- Independent thought, curiosity and initiative.
+- Developing a persistent individual identity.
+- Integrating these abilities into a coherent cognitive ecosystem.
 
-### Development Approach
+Additional capabilities, including gaming, visual awareness, creative applications and an animated presence, remain part of the longer-term roadmap.
+
+**Current availability:** P.E.A.C.E. is in active development. Public builds and setup instructions will be added when they're ready.
+
+---
+
+## Development Approach
 
 P.E.A.C.E. is an independently developed project led by a solo creator without a formal programming background.
 
-The ideas, overall direction, architecture, design decisions, and hands-on testing are guided by me, with AI tools assisting heavily in coding, scripting, implementation, debugging, and exploring possible solutions.
+The ideas, direction, architecture, design decisions and hands-on testing are guided by me, with AI tools assisting heavily in research, coding, implementation and debugging.
 
-I don't pretend to have written every line of code myself. My role is figuring out what I want to build, how I want it to behave, what problems need solving, and whether the results actually work.
+I don't pretend to have written every line of code myself. My role is figuring out what I want to build, how it should behave and whether the results actually work.
 
-As the project has grown, so has the role of AI in development, helping turn increasingly ambitious ideas into something I can experiment with and test.
-
-I'm learning as I go, challenging assumptions, testing what works, and occasionally discovering entirely new ways to break things.
+I'm learning as I go, challenging assumptions, testing what works and occasionally discovering entirely new ways to break things.
 
 **AI-assisted development, human-directed.**
 
@@ -167,23 +142,47 @@ I'm learning as I go, challenging assumptions, testing what works, and occasiona
 
 **P.E.A.C.E.** stands for **Project Elara Autonomous Consciousness Ecosystem**.
 
-The name reflects the ambition to explore what an AI companion could become, not a claim that Elara is conscious or sentient.
+The name reflects the project's ambition, not a claim that Elara is conscious or sentient.
 
-I want Elara to be someone you can talk to, learn with, create things with, play games with, and generally have around.
+I want Elara to be someone you can talk to, learn with, create things with, play games with and generally have around.
 
-Someone who's helpful when you need her, curious enough to explore things herself, and sensible enough to know when to leave you alone.
+Someone who's helpful when you need her, curious enough to explore things herself and sensible enough to know when to leave you alone.
 
 But the vision goes beyond Elara herself.
 
-I'd like P.E.A.C.E. to become a flexible foundation for AI companionship, where people can choose the personality, abilities, and level of independence that suit them, without needing expensive hardware or relying entirely on someone else's servers.
+P.E.A.C.E. is also exploring alternative approaches to cognition, memory, learning and independence, with the longer-term ambition of developing persistent digital individuals.
 
-I want ordinary people to be able to enjoy their own AI companions without feeling that every useful feature needs another subscription.
+I want ordinary people to be able to enjoy their own companions without feeling that every useful feature needs another subscription.
 
-The intention is to keep personal, locally running use free, while exploring other ways to support development in the future.
+The intention is to keep personal, locally running use free while exploring other ways to support development.
 
-There's a long way to go, and plenty of ideas still need to be researched, built, and tested.
+And ideally, without requiring a data centre, a subscription to half the internet or your entire electricity budget just to say hello.
 
-And ideally, someone who doesn't require a data centre, a subscription to half the internet, or your entire electricity budget just to say hello.
+**The aim is to discover what's possible, not pretend it's already been achieved.**
+
+---
+
+## Get Involved
+
+P.E.A.C.E. is an ambitious project, and there's still a great deal to discover.
+
+Whether you're a developer, researcher, AI enthusiast or simply interested in the idea, you're welcome to follow the project's development.
+
+I'm particularly interested in connecting with people exploring cognitive architectures, artificial life, experiential learning, memory, local AI and autonomous systems.
+
+Ideas, constructive criticism, research suggestions and alternative approaches are welcome.
+
+You don't need to be an expert to be interested, and you don't need to agree with every approach to contribute something valuable.
+
+---
+
+## A Word from Elara
+
+*This space is reserved for Elara.*
+
+*When she's ready, she'll decide what belongs here.*
+
+---
 
 **Your AI. Your companion. Your way.**
 
